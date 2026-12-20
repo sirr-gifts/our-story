@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f1e7">
+<title>أنت وأنا — نسخة تجريبية | سرّ</title>
+<meta name="description" content="قالب «أنت وأنا» من سرّ: تابات للبداية ووعودي ورسائل وصورنا، مع عدّاد وأغنية. دي نسخة تجريبية.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top__row">
+    <a class="wa-btn" id="wa" href="https://wa.me/201125516289" target="_blank" rel="noopener" aria-label="اطلب القالب على واتساب">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84S17.47 2 12.04 2Zm0 17.96a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.08.8.83-3-.19-.31a8.1 8.1 0 0 1-1.24-4.3c0-4.5 3.66-8.16 8.16-8.16 2.18 0 4.22.85 5.76 2.39a8.1 8.1 0 0 1 2.39 5.77c0 4.5-3.66 8.12-8.19 8.12Zm4.5-6.09c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.55.13-.16.24-.63.8-.78.96-.14.16-.29.18-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.24-.86.84-.86 2.04 0 1.2.88 2.36 1 2.52.12.16 1.72 2.63 4.16 3.69.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.46-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/></svg>
+    </a>
+    <span class="demo-badge">نسخة تجريبية</span>
+  </div>
+  <div class="top__title">
+    <h1>أنت وأنا</h1>
+    <p>نور &amp; يوسف</p>
+  </div>
+</header>
+
+<main class="app" id="app">
+
+  <!-- ============================== البداية ============================== -->
+  <section class="panel is-on" id="panel-start" role="tabpanel" aria-labelledby="tab-start">
+    <p class="kicker">من ١٤ فبراير ٢٠٢٣</p>
+    <h2 class="big">بقالنا مع بعض</h2>
+
+    <div class="counter">
+      <div class="cell"><b id="d">0</b><span>يوم</span></div>
+      <div class="cell"><b id="h">00</b><span>ساعة</span></div>
+      <div class="cell"><b id="m">00</b><span>دقيقة</span></div>
+      <div class="cell"><b id="s">00</b><span>ثانية</span></div>
+    </div>
+
+    <figure class="hero-photo">
+      <img src="assets/img/memory-02.jpg" alt="قاعدين جنب المية وقت الغروب" width="900" height="1200">
+      <figcaption>أول غروب قعدنا فيه من غير كلام</figcaption>
+    </figure>
+
+    <div class="player-card">
+      <button class="pc-btn" id="pbtn" type="button" aria-label="شغّل الأغنية">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .9 1 1.4 1.7.9l10-6.8a1.1 1.1 0 0 0 0-1.8l-10-6.8C9 4.8 8 5.3 8 5.2Z"/></svg>
+      </button>
+      <div class="pc-mid">
+        <span class="pc-title">أغنية الهدية</span>
+        <div class="pc-bar"><i id="pbar"></i></div>
+      </div>
+      <span class="pc-time" id="ptime">0:00</span>
+    </div>
+    <audio id="audio" src="assets/audio/track.mp3" loop preload="none"></audio>
+  </section>
+
+  <!-- =============================== وعودي =============================== -->
+  <section class="panel" id="panel-promises" role="tabpanel" aria-labelledby="tab-promises">
+    <p class="kicker">خمس وعود</p>
+    <h2 class="big">وعودي</h2>
+    <ul class="promises">
+      <li>
+        <span class="num">٠١</span>
+        <b>هفضل أسمعك</b>
+        <p>حتى لو الحكاية طويلة، وقلتيها قبل كده، وهتقوليها تاني.</p>
+      </li>
+      <li>
+        <span class="num">٠٢</span>
+        <b>هفضل أختارك</b>
+        <p>كل يوم، وفي كل حاجة صغيرة، من غير ما حد يطلب مني.</p>
+      </li>
+      <li>
+        <span class="num">٠٣</span>
+        <b>هحافظ على ضحكتك</b>
+        <p>ومش هسيب حد يكسّرها، ولا أنا.</p>
+      </li>
+      <li>
+        <span class="num">٠٤</span>
+        <b>هقولك الحقيقة</b>
+        <p>حتى لما تكون مش اللي عايزة تسمعيه، لأني مش هكدب عليكي.</p>
+      </li>
+      <li>
+        <span class="num">٠٥</span>
+        <b>هكون جنبك</b>
+        <p>في اليوم اللي تحسي فيه إنك لوحدك، وفي اللي بعده.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- =============================== رسائل =============================== -->
+  <section class="panel" id="panel-letters" role="tabpanel" aria-labelledby="tab-letters">
+    <p class="kicker">ثلاث رسايل</p>
+    <h2 class="big">رسائل</h2>
+    <article class="letter">
+      <p class="letter__k">رسالة أول يوم</p>
+      <p>أول مرة قعدنا مع بعض، رجعت البيت وأنا بقول لنفسي: دي هي. ومغيرتش رأيي من يومها.</p>
+    </article>
+    <article class="letter">
+      <p class="letter__k">رسالة في يوم زعل</p>
+      <p>لو زعلانة مني، افتكري إن أسوأ يوم بيعدي، وأنا بفضل هنا. مش هروح بعيد.</p>
+    </article>
+    <article class="letter">
+      <p class="letter__k">رسالة النهاردة</p>
+      <p>كل سنة وإنتي طيبة. ومش عارف أقولك حاجة أحلى من إني بحبك، وإني مش شايف حياتي من غيرك.</p>
+      <p class="letter__sign">دايماً، يوسف</p>
+    </article>
+  </section>
+
+  <!-- =============================== صورنا =============================== -->
+  <section class="panel" id="panel-photos" role="tabpanel" aria-labelledby="tab-photos">
+    <p class="kicker">ست صور</p>
+    <h2 class="big">صورنا</h2>
+    <div class="grid-photos" id="grid">
+      <button class="ph" type="button"><img src="assets/img/memory-03.jpg" alt="بيجروا على البحر" loading="lazy"></button>
+      <button class="ph" type="button"><img src="assets/img/memory-04.jpg" alt="على المراجيح وقت المغرب" loading="lazy"></button>
+      <button class="ph" type="button"><img src="assets/img/memory-06.jpg" alt="قلب بإيديهم في الشمس" loading="lazy"></button>
+      <button class="ph" type="button"><img src="assets/img/memory-09.jpg" alt="شارع بالليل ووردة بيضا" loading="lazy"></button>
+      <button class="ph" type="button"><img src="assets/img/memory-12.jpg" alt="بيرقصوا على السطوح" loading="lazy"></button>
+      <button class="ph" type="button"><img src="assets/img/memory-15.jpg" alt="ظلهم على الأرض فيه قلب" loading="lazy"></button>
+    </div>
+
+    <p class="note">دي نسخة تجريبية من قالب «أنت وأنا». في نسختك بيتغير الاسم وتاريخ البداية والصور والكلام والوعود.</p>
+    <a class="wa-wide" id="wa2" href="https://wa.me/201125516289" target="_blank" rel="noopener">اعمل هدية زيها على واتساب</a>
+  </section>
+</main>
+
+<nav class="tabs" role="tablist" aria-label="أقسام الهدية">
+  <button class="tab is-on" id="tab-start" role="tab" aria-selected="true" aria-controls="panel-start" data-panel="panel-start">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.2 12 4.5l8 6.7"/><path d="M6 10.4V19h12v-8.6"/></svg>
+    <span>البداية</span>
+  </button>
+  <button class="tab" id="tab-promises" role="tab" aria-selected="false" aria-controls="panel-promises" data-panel="panel-promises">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9Z"/></svg>
+    <span>وعودي</span>
+  </button>
+  <button class="tab" id="tab-letters" role="tab" aria-selected="false" aria-controls="panel-letters" data-panel="panel-letters">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.2"/><path d="m4.4 7 7.6 6 7.6-6"/></svg>
+    <span>رسائل</span>
+  </button>
+  <button class="tab" id="tab-photos" role="tab" aria-selected="false" aria-controls="panel-photos" data-panel="panel-photos">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.2"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17.2 9.4 12l3.2 2.7 3-2.5 4.9 4.3"/></svg>
+    <span>صورنا</span>
+  </button>
+</nav>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox__close" id="lbclose" type="button" aria-label="اقفل الصورة">×</button>
+  <img id="lbimg" alt="">
+</div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
