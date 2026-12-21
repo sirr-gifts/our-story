@@ -1,5 +1,5 @@
 /* ==========================================================================
-   سرّ | SIRR — قالب «أنت وأنا» (نسخة تجريبية)
+   سرّ | SIRR — قالب «أنت وأنا» ()
    ========================================================================== */
 
 :root{
@@ -48,7 +48,7 @@ a{ color:inherit; }
   font-size:11px; padding:5px 10px; border-radius:999px;
   color:var(--rose); background:rgba(164,72,95,.08);
   border:1px solid rgba(164,72,95,.24);
-}
+;max-width:calc(100% - 24px);white-space:normal;line-height:1.2;text-align:center;font-size:10px}
 .wa-btn{
   width:34px; height:34px; border-radius:50%; display:grid; place-items:center;
   color:#fff; background:#25d366;

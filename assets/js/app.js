@@ -1,9 +1,7 @@
-/* سرّ | SIRR — قالب «أنت وأنا» · نسخة تجريبية */
+/* سرّ | SIRR — قالب «أنت وأنا» ·  */
 (function () {
   'use strict';
-
-  var WA_NUMBER = '201125516289';
-  var WA_TEXT = 'عايز قالب أنت وأنا من سرّ';
+  var CONTACT_URL = 'https://ig.me/m/sirr_gifts';
 
   /* تاريخ البداية — بدّله في نسخة العميل */
   var SINCE = new Date('2023-02-14T19:30:00+02:00');
@@ -94,11 +92,10 @@
     lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
   }
 
-  function setWaLinks() {
-    var href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(WA_TEXT);
+  function setContactLinks() {
     ['wa', 'wa2'].forEach(function (id) {
-      var el = $(id);
-      if (el) el.setAttribute('href', href);
+      var el = document.getElementById(id);
+      if (el) el.setAttribute('href', CONTACT_URL);
     });
   }
 
@@ -108,7 +105,7 @@
     initTabs();
     initPlayer();
     initLightbox();
-    setWaLinks();
+    setContactLinks();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
